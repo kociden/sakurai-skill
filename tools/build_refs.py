@@ -36,8 +36,8 @@ for b in blocks:
     seen.add(num)
     body = b.strip()
     body = re.sub(r"\n# .*$", "", body, flags=re.S)  # 次ファイルの表題が紛れたら落とす
-    cm = re.search(r"【(.+?)】", title)
-    key = CATS.get(cm.group(1)) if cm else None
+    cats = re.findall(r"【([^【】]+)】", title)  # 題名に【】を含む回があるので、末尾の【】を分類とする
+    key = CATS.get(cats[-1]) if cats else None
     if key is None or "（知見少なめ）" in body.split("\n", 1)[-1][:12]:
         key = MISC
     groups.setdefault(key, []).append((num, body))
