@@ -65,3 +65,16 @@ tools/
 
 - 原則は桜井氏の大作・アクション寄りの経験に基づくので、ジャンルや規模に合わない所はそのまま当てはめず、狙い（遊ぶ人を楽しませること）から読み替える前提で書いています。
 - 誤りや抜けを見つけたら issue で教えてください。
+
+## ライセンス
+
+| 対象 | ライセンス |
+|---|---|
+| 文章と画像（`skills/`、`examples/`、この README） | [CC BY 4.0](LICENSE) |
+| スクリプト（`tools/`） | [MIT](tools/LICENSE) |
+
+- 出典を書けば、複製・再配布・改変ができます。商用でも使えます。表示の例: 「[sakurai-skill](https://github.com/kociden/sakurai-skill) by kociden, CC BY 4.0」。変更した時は、変更したことも書いてください。
+- 再配布する時は、非公式であること、AI による要約であることの注意書きも残してもらえると助かります。
+- 許可しているのは、このリポジトリの作者が権利を持つ部分だけです。元の動画、字幕、ゲームの名称・キャラクターなどの権利はそれぞれの権利者にあり、このライセンスには含まれません。
+
+**English:** Text and images are licensed under [CC BY 4.0](LICENSE); scripts in `tools/` are under the [MIT License](tools/LICENSE). When redistributing, please also keep the notes that this is unofficial and an AI-generated summary. The licenses cover only what the author of this repository owns. They do not cover the original videos, their subtitles, or any game titles and characters, which belong to their respective owners.
